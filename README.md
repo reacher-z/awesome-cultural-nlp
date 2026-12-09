@@ -192,6 +192,7 @@ Personas in LLMs | Arxiv 2024 | [2406.13993](https://arxiv.org/pdf/2406.13993) |
 | Title                                       | Conference / Journal | Paper                                     | Code                                        | Remarks   |
 | ------------------------------------------- | ---------- | ----------------------------------------- | ------------------------------------------- |-----------|
 | Cross-Cultural Similarity Features for Cross-Lingual Transfer Learning of Pragmatically Motivated Tasks | EACL 2021 | [2006.09336](https://arxiv.org/abs/2006.09336) | []() | Sentiment Analysis |
+| WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions | arXiv 2025 | [2505.24195](https://arxiv.org/abs/2505.24195) | [GitHub](https://github.com/reacher-z/WikiGap) | Multilingual Wikipedia / Epistemic Equity |
 |  |  | []() | []() | []() |
 
 ## Contributing
